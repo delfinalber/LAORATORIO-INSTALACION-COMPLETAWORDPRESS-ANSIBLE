@@ -1,1 +1,1 @@
-{"dependencies":[["net-ssh",[">= 2.6.5","< 8.0.0"]],["net-scp",[">= 1.1"]],["log4r",["~> 1.1"]],["vagrant-scp",["= 0.5.9"]]],"checksum":"54d41df3c35f1f2ee8d1113fd74b8321487f2ed1e73f35c095c13cd9ba604043","vagrant_version":"2.4.9"}
+{"dependencies":[["log4r",[">= 0"]],["concurrent-ruby",["~> 1.0"]],["i18n",[">= 0"]],["micromachine",[">= 2","< 4"]],["vagrant-vbguest",["= 0.32.0"]]],"checksum":"866789ba604291349d3d432863f71d0de7b21fa8455fd65823ab31404ba1c961","vagrant_version":"2.4.9"}
